@@ -1,0 +1,8 @@
+{
+	"compilerOptions": {
+		"noEmit": true,
+		"paths": {
+			"@shared": ["./src/shared/index.js"]
+		}
+	}
+}
